@@ -45,7 +45,7 @@ setInterval(updateCountdown, 1000);
 // WhatsApp RSVP
 const rsvpForm = document.getElementById("rsvpForm");
 const formHint = document.getElementById("formHint");
-const academyWhatsApp = "201038965983";
+const academyWhatsApp = "201110426173";
 
 rsvpForm.addEventListener("submit", (event) => {
   event.preventDefault();
